@@ -1,0 +1,12 @@
+# Executable files
+*.exe
+
+# Test input and output
+data
+
+# Main code file
+main.cpp
+Makefile
+
+# Other
+.vscode
